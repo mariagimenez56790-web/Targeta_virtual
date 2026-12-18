@@ -1,0 +1,236 @@
+{
+  "_nota": "Guion maestro del mensaje (fase 4). Lo redacta Claude; Codex lo usa para la voz y la secuencia. 'gesto' = clip corporal del GLB F4; 'cara' = expresión base durante el fragmento (además del lipsync); 'pausa' = silencio en segundos DESPUÉS del fragmento; 'enfasis' = palabras que deben destacarse (más lentas o con un leve cambio de tono); 'ritmo' = factor de lentitud (1 = normal de la voz, >1 = más pausado).",
+  "fragmentos": [
+    {
+      "id": "f01",
+      "texto": "¡Hola, ingeniero!",
+      "emocion": "alegria",
+      "gesto": "Saludo",
+      "cara": "alegria",
+      "pausa": 0.7,
+      "enfasis": [
+        "Hola"
+      ],
+      "ritmo": 1.0
+    },
+    {
+      "id": "f02",
+      "texto": "Hoy queremos dedicarle un pequeño detalle para agradecerle por todo lo que ha significado en nuestra formación.",
+      "emocion": "ternura",
+      "gesto": "Conversacion",
+      "cara": "sonrisa",
+      "pausa": 0.8,
+      "enfasis": [
+        "pequeño detalle",
+        "todo"
+      ],
+      "ritmo": 1.08
+    },
+    {
+      "id": "f03",
+      "texto": "Gracias por su paciencia, por su dedicación, por cada consejo,",
+      "emocion": "gratitud",
+      "gesto": "Conversacion",
+      "cara": "sonrisa",
+      "pausa": 0.35,
+      "enfasis": [
+        "paciencia",
+        "dedicación",
+        "consejo"
+      ],
+      "ritmo": 1.1
+    },
+    {
+      "id": "f04",
+      "texto": "y, sobre todo, por compartir sus conocimientos con nosotros con tanta generosidad.",
+      "emocion": "ternura",
+      "gesto": "Manos_Corazon",
+      "cara": "ternura",
+      "pausa": 0.9,
+      "enfasis": [
+        "sobre todo",
+        "generosidad"
+      ],
+      "ritmo": 1.12
+    },
+    {
+      "id": "f05",
+      "texto": "No existen palabras suficientes para expresar nuestra gratitud",
+      "emocion": "emocion",
+      "gesto": "Conversacion",
+      "cara": "ternura",
+      "pausa": 0.3,
+      "enfasis": [
+        "palabras suficientes"
+      ],
+      "ritmo": 1.12
+    },
+    {
+      "id": "f06",
+      "texto": "por el tiempo, el esfuerzo y el cariño que puso en cada una de sus enseñanzas.",
+      "emocion": "gratitud",
+      "gesto": "Reverencia",
+      "cara": "rubor",
+      "pausa": 1.0,
+      "enfasis": [
+        "cariño"
+      ],
+      "ritmo": 1.12
+    },
+    {
+      "id": "f07",
+      "texto": "Nos llevamos mucho más que conocimientos.",
+      "emocion": "alegria",
+      "gesto": "Conversacion",
+      "cara": "sonrisa",
+      "pausa": 0.45,
+      "enfasis": [
+        "mucho más"
+      ],
+      "ritmo": 1.05
+    },
+    {
+      "id": "f08",
+      "texto": "Nos llevamos experiencias, aprendizajes, momentos compartidos y el bonito recuerdo de haber tenido la oportunidad de conocerlo.",
+      "emocion": "nostalgia_feliz",
+      "gesto": "Conversacion",
+      "cara": "sonrisa_ojos_cerrados",
+      "pausa": 1.0,
+      "enfasis": [
+        "bonito recuerdo",
+        "conocerlo"
+      ],
+      "ritmo": 1.1
+    },
+    {
+      "id": "f09",
+      "texto": "Esperamos que la vida nos permita volver a encontrarnos,",
+      "emocion": "esperanza",
+      "gesto": "Conversacion",
+      "cara": "sonrisa",
+      "pausa": 0.35,
+      "enfasis": [
+        "volver a encontrarnos"
+      ],
+      "ritmo": 1.1
+    },
+    {
+      "id": "f10",
+      "texto": "quizás en otros caminos, en nuevos proyectos o en nuevas etapas profesionales,",
+      "emocion": "esperanza",
+      "gesto": "Conversacion",
+      "cara": "alegria",
+      "pausa": 0.35,
+      "enfasis": [],
+      "ritmo": 1.06
+    },
+    {
+      "id": "f11",
+      "texto": "y que la amistad y el aprecio que construimos durante este tiempo perduren siempre.",
+      "emocion": "amistad",
+      "gesto": "Abrazo",
+      "cara": "ternura",
+      "pausa": 1.0,
+      "enfasis": [
+        "amistad",
+        "siempre"
+      ],
+      "ritmo": 1.12
+    },
+    {
+      "id": "f12",
+      "texto": "Gracias por creer en nosotros, por guiarnos y por formar parte de una etapa tan importante de nuestras vidas.",
+      "emocion": "gratitud",
+      "gesto": "Manos_Corazon",
+      "cara": "ternura",
+      "pausa": 0.9,
+      "enfasis": [
+        "creer en nosotros",
+        "tan importante"
+      ],
+      "ritmo": 1.1
+    },
+    {
+      "id": "f13",
+      "texto": "Este pequeño recuerdo es una manera de decirle lo mucho que valoramos todo lo que hizo por nosotros.",
+      "emocion": "cariño",
+      "gesto": "Entregar_Corazon",
+      "cara": "rubor",
+      "pausa": 0.8,
+      "enfasis": [
+        "lo mucho que valoramos"
+      ],
+      "ritmo": 1.08,
+      "efecto": "corazon_aparece"
+    },
+    {
+      "id": "f14",
+      "texto": "¡Le deseamos de corazón muchos éxitos y felicidad!",
+      "emocion": "alegria",
+      "gesto": "Celebracion",
+      "cara": "alegria",
+      "pausa": 0.7,
+      "enfasis": [
+        "de corazón",
+        "felicidad"
+      ],
+      "ritmo": 1.0
+    },
+    {
+      "id": "f15",
+      "texto": "Con mucho cariño y gratitud, sus estudiantes.",
+      "emocion": "ternura",
+      "gesto": "Reverencia",
+      "cara": "ternura",
+      "pausa": 0.6,
+      "enfasis": [
+        "cariño",
+        "gratitud"
+      ],
+      "ritmo": 1.15
+    },
+    {
+      "id": "f16",
+      "texto": "¡Muchas gracias por todo, ingeniero!",
+      "emocion": "alegria_emocion",
+      "gesto": "Besito",
+      "cara": "sonrisa_ojos_cerrados",
+      "pausa": 0.5,
+      "enfasis": [
+        "todo",
+        "ingeniero"
+      ],
+      "ritmo": 1.0,
+      "efecto": "besito_corazon_particulas",
+      "nota_cara": "El clip Besito trae su propia cara de beso (Boca_U y ojos cerrados) sincronizada con la mano; una expresión fija la adelantaba (revisión de Claude)."
+    }
+  ],
+  "cierre": [
+    {
+      "gesto": "Despedida",
+      "cara": "sonrisa",
+      "duracion": 3.0
+    },
+    {
+      "gesto": "Baile_03",
+      "cara": "alegria",
+      "duracion": 8.0,
+      "nota": "celebración final con baile; corazones y partículas"
+    }
+  ],
+  "frases_bonitas": [
+    "f07",
+    "f08",
+    "f11",
+    "f16"
+  ],
+  "saludo": [
+    "f01",
+    "f02"
+  ],
+  "despedida": [
+    "f14",
+    "f15",
+    "f16"
+  ]
+}

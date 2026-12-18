@@ -1,0 +1,24 @@
+{
+  "voz_predeterminada": "A",
+  "bienvenida": {
+    "titulo": "Malvavisco Dev",
+    "texto": "Enfoque la tarjeta con la cámara trasera para ver a Malvavisco Dev en 3D.",
+    "permiso_camara": "Al iniciar, el navegador le pedirá permiso para usar la cámara."
+  },
+  "seguimiento": {
+    "filterMinCF": 0.0001,
+    "filterBeta": 0.01,
+    "warmupTolerance": null,
+    "missTolerance": null
+  },
+  "modelo": {
+    "altura": 0.75,
+    "desplazamiento": {
+      "x": 0,
+      "y": 0.03,
+      "z": 0
+    }
+  },
+  "inicio_automatico": true,
+  "tarjeta_predeterminada": "B"
+}

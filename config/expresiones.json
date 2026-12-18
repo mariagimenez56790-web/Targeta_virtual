@@ -1,0 +1,13 @@
+{
+  "_nota": "Biblioteca de expresiones de la fase 4 (Claude). Se componen con las shape keys existentes del modelo; la cara base (todo a 0) es «feliz con ojos de arco». 'boca_libre' = el lipsync puede mover la boca encima; 'anim' = pequeña animación procedural que el visor añade (risa: rebote de cabeza y boca que se abre y cierra).",
+  "sonrisa":               {"etiqueta": "Sonreír",              "claves": {"Ojos_Abiertos": 1.0, "Boca_E": 0.55, "Rubor_Intenso": 0.25}, "boca_libre": true},
+  "sonrisa_ojos_cerrados": {"etiqueta": "Sonrisa tierna",       "claves": {"Rubor_Intenso": 0.45}, "boca_libre": true},
+  "guino_izq":             {"etiqueta": "Guiño izquierdo",      "claves": {"Guino_L": 1.0, "Boca_E": 0.5, "Rubor_Intenso": 0.35}, "boca_libre": true},
+  "guino_der":             {"etiqueta": "Guiño derecho",        "claves": {"Guino_R": 1.0, "Boca_E": 0.5, "Rubor_Intenso": 0.35}, "boca_libre": true},
+  "rubor":                 {"etiqueta": "Ruborizarse",          "claves": {"Ojos_Abiertos": 0.55, "Boca_Cerrada": 0.7, "Rubor_Intenso": 1.0}, "boca_libre": false},
+  "sorpresa":              {"etiqueta": "Sorprenderse",         "claves": {"Ojos_Sorpresa": 1.0, "Boca_Sorpresa": 1.0, "Rubor_Intenso": 0.2}, "boca_libre": false},
+  "alegria":               {"etiqueta": "Alegría",              "claves": {"Ojos_Abiertos": 1.0, "Boca_A": 0.9, "Rubor_Intenso": 0.45}, "boca_libre": true},
+  "ternura":               {"etiqueta": "Ternura",              "claves": {"Ojos_Cerrados": 0.75, "Boca_Cerrada": 0.45, "Rubor_Intenso": 0.85}, "boca_libre": true},
+  "risa":                  {"etiqueta": "Reír",                 "claves": {"Boca_A": 0.6, "Rubor_Intenso": 0.6}, "boca_libre": false, "anim": "risa"},
+  "besito":                {"etiqueta": "Besito",               "claves": {"Ojos_Cerrados": 0.9, "Boca_U": 1.0, "Rubor_Intenso": 1.0}, "boca_libre": false}
+}

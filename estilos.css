@@ -1,0 +1,135 @@
+:root {
+  color-scheme: dark;
+  font: 16px/1.45 system-ui, sans-serif;
+  color: #fff;
+  background: #09172e;
+  --cian: #68eaf7;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; }
+#camara { position: fixed; inset: 0; overflow: hidden; isolation: isolate; background: #09172e; }
+#camara canvas { transition: opacity 130ms linear; }
+main { position: fixed; inset: 0; pointer-events: none; }
+.bienvenida, .controles, #debug { pointer-events: auto; }
+.bienvenida {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  justify-items: start;
+  padding: 1.5rem;
+  background: radial-gradient(ellipse at 68% 20%, #12375a, #09172e 70%);
+  overflow: auto;
+}
+h1 { color: var(--cian); font-size: clamp(2.5rem, 9vw, 5rem); line-height: 1; margin: 0; }
+.bienvenida p { max-width: 33rem; }
+#permiso-camara { margin: 0 0 1rem; font-size: .875rem; color: #d5e4f6; }
+button, select, input { font: inherit; }
+button, select {
+  min-block-size: 44px;
+  min-inline-size: 44px;
+  padding: .35rem .75rem;
+  border-radius: .55rem;
+  border: 1px solid #6796b5;
+  background: #132b47;
+  color: white;
+}
+button:enabled { cursor: pointer; }
+button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--cian); outline-offset: 2px; }
+button:disabled { color: #b8c9dc; }
+button[aria-pressed="true"], button[aria-expanded="true"] { border-color: var(--cian); }
+#iniciar { background: var(--cian); color: #09172e; font-weight: 700; }
+.guia {
+  position: absolute;
+  top: 43%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  width: max-content;
+  max-width: 95%;
+}
+.marco {
+  margin: auto;
+  width: min(44vw, 29vh, 210px);
+  aspect-ratio: 105 / 148;
+  background:
+    conic-gradient(from 90deg at 2px 2px, transparent 90deg, #68eaf7 0) top left,
+    conic-gradient(from 180deg at calc(100% - 2px) 2px, transparent 90deg, #68eaf7 0) top right,
+    conic-gradient(from 0deg at 2px calc(100% - 2px), transparent 90deg, #68eaf7 0) bottom left,
+    conic-gradient(from 270deg at calc(100% - 2px) calc(100% - 2px), transparent 90deg, #68eaf7 0) bottom right;
+  background-size: 21px 21px;
+  background-repeat: no-repeat;
+}
+.guia p, #aviso, #debug { background: #09172eea; padding: .4rem .7rem; border-radius: .5rem; }
+.controles {
+  position: absolute;
+  bottom: max(.5rem, env(safe-area-inset-bottom));
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: calc(100% - 1rem);
+}
+nav, .panel {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: .3rem;
+  background: #09172edb;
+  padding: .35rem;
+  border-radius: .75rem;
+}
+nav {
+  flex-wrap: nowrap;
+  justify-content: flex-start;
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+
+.panel {
+  margin: 0 0 .35rem auto;
+  width: fit-content;
+  max-width: min(100%, 34rem);
+  max-height: 26dvh;
+  overflow: auto;
+  background: #09172ef2;
+}
+nav button { flex: 0 0 auto; white-space: nowrap; font-size: .85rem; padding-inline: .55rem; }
+.destacado {
+  background: var(--cian);
+  border-color: var(--cian);
+  color: #09172e;
+  font-weight: 750;
+}
+.destacado:disabled { color: #233e54; background: #a2c5d2; }
+.destacado span { margin-inline-end: .15rem; }
+.subtitulos {
+  width: fit-content;
+  max-width: min(100%, 35rem);
+  min-height: 2.2rem;
+  margin: 0 auto .35rem;
+  padding: .35rem .7rem;
+  text-align: center;
+  font-size: 16px;
+  line-height: 1.35;
+  background: #09172edb;
+  border-radius: .55rem;
+}
+@media (max-width: 425px) {
+  .controles { width: calc(100% - 1rem); }
+  nav { gap: .23rem; padding: .25rem; }
+  nav button { font-size: .8rem; padding-inline: .4rem; }
+}
+.panel label { display: inline-flex; min-height: 44px; gap: .4rem; align-items: center; }
+#volumen { width: 6rem; }
+#aviso { margin: 0 0 .35rem; }
+#musica { accent-color: var(--cian); }
+#debug { position: absolute; top: env(safe-area-inset-top); left: .5rem; max-width: 90%; white-space: pre-wrap; }
+@media (orientation: landscape) and (max-height: 480px) {
+  .bienvenida { padding: .75rem 1.5rem; }
+  h1 { font-size: 2.5rem; }
+  .guia { top: 38%; }
+}
+
+
